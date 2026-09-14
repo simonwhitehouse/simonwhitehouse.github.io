@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy | As One Tomorrow</title>
+    <meta name="description" content="Privacy Policy for the As One Tomorrow iOS app.">
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #f7f5ef;
+            --ink: #20231f;
+            --muted: #62685f;
+            --rule: #d8d3c8;
+            --accent: #2d5f45;
+            --panel: #fffdf8;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #141610;
+                --ink: #f4f0e7;
+                --muted: #bbb4a7;
+                --rule: #39382f;
+                --accent: #9fd3ad;
+                --panel: #1d2018;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.6;
+            background: var(--bg);
+            color: var(--ink);
+        }
+
+        main {
+            width: min(760px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 56px 0 72px;
+        }
+
+        header {
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--rule);
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: clamp(2rem, 7vw, 3.25rem);
+            line-height: 1.05;
+            letter-spacing: 0;
+        }
+
+        h2 {
+            margin: 34px 0 10px;
+            font-size: 1.25rem;
+            line-height: 1.25;
+            letter-spacing: 0;
+        }
+
+        p,
+        li {
+            font-size: 1rem;
+        }
+
+        p {
+            margin: 0 0 14px;
+        }
+
+        ul {
+            padding-left: 1.25rem;
+            margin: 0 0 14px;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .summary {
+            font-size: 1.1rem;
+            color: var(--muted);
+            max-width: 42rem;
+        }
+
+        .note {
+            padding: 16px 18px;
+            border: 1px solid var(--rule);
+            border-radius: 8px;
+            background: var(--panel);
+            color: var(--muted);
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 22px;
+            border-top: 1px solid var(--rule);
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Privacy Policy</h1>
+            <p class="summary">This policy explains how As One Tomorrow handles information when you use the iOS app.</p>
+            <p><strong>Last updated:</strong> 14 September 2026</p>
+        </header>
+
+        <section>
+            <h2>Overview</h2>
+            <p>As One Tomorrow is designed to be lightweight and private. The app does not use advertising, third-party analytics, tracking SDKs, location access, contacts, photos, camera, microphone, or health data.</p>
+            <p>The app shows one shared daily challenge and lets you mark the challenge as complete. It also offers optional local reminders.</p>
+        </section>
+
+        <section>
+            <h2>Information the app uses</h2>
+            <p>The app uses Apple CloudKit to load the daily challenge and update the shared completion count.</p>
+            <ul>
+                <li>You can read the daily challenge without creating an account in the app.</li>
+                <li>If you mark a challenge as complete, CloudKit requires you to be signed in to iCloud.</li>
+                <li>When you mark a challenge as complete, the app creates a CloudKit completion record containing the challenge identifier, a reference to the challenge, and the completion time.</li>
+                <li>Apple CloudKit may attach system metadata to that record, such as the iCloud user record that created it. The app uses this to avoid duplicate completions and to restore your completion history on your Apple devices.</li>
+            </ul>
+            <p>As One Tomorrow does not receive your Apple ID email address, phone number, contacts, photos, or precise location through this process.</p>
+        </section>
+
+        <section>
+            <h2>Information stored on your device</h2>
+            <p>The app may store basic preferences on your device, including whether you have seen onboarding screens and whether you have enabled reminders. Your chosen reminder time stays on your device.</p>
+            <p>You can remove local app data by deleting the app from your device.</p>
+        </section>
+
+        <section>
+            <h2>Notifications</h2>
+            <p>Reminders are optional. If you choose to turn them on, iOS will ask for notification permission. Reminders are scheduled locally by your device and can be turned off in the app settings or in iOS Settings.</p>
+        </section>
+
+        <section>
+            <h2>Sharing and third parties</h2>
+            <p>The app uses Apple CloudKit as its cloud service. Data handled through CloudKit is processed by Apple under Apple&rsquo;s own terms and privacy practices.</p>
+            <p>As One Tomorrow does not sell personal information and does not share information with advertisers or data brokers.</p>
+        </section>
+
+        <section>
+            <h2>Retention and deletion</h2>
+            <p>CloudKit completion records may be kept while the app continues to operate, so the app can prevent duplicate completions and restore completion history. You can request deletion of completion records associated with your iCloud user record by contacting us.</p>
+            <p>Reminder settings and other local preferences are stored on your device until you change them, turn reminders off, or delete the app.</p>
+        </section>
+
+        <section>
+            <h2>Changes to this policy</h2>
+            <p>This policy may be updated if the app changes how it handles information. The updated version will be posted on this page with a new last updated date.</p>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p class="note">Before publishing, replace this line with your support email address or support website. Example: For privacy questions or deletion requests, contact <a href="mailto:support@example.com">support@example.com</a>.</p>
+        </section>
+
+        <footer>
+            <p><a href="as-one-tomorrow.html">As One Tomorrow</a> is an iOS app for a shared daily challenge.</p>
+        </footer>
+    </main>
+</body>
+</html>

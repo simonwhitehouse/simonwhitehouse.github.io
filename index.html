@@ -1,39 +1,198 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beforecast - Fishing Weather App</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <meta name="description" content="Beforecast provides weather, wind direction, air pressure, and moon phases for anglers. Plan your fishing trips with precision.">
-    <meta name="keywords" content="Beforecast, fishing, weather, app, anglers, moon phases">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simon Whitehouse Apps</title>
+    <meta name="description" content="Apps by Simon Whitehouse, including Beforecast and As One Tomorrow.">
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #f5f2ea;
+            --ink: #20231f;
+            --muted: #656b62;
+            --line: #d8d1c4;
+            --panel: #fffdf8;
+            --green: #40572d;
+            --green-ink: #ffffff;
+            --forest: #2d5f45;
+            --forest-ink: #ffffff;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #151711;
+                --ink: #f3efe6;
+                --muted: #bbb4a7;
+                --line: #3c392f;
+                --panel: #1f2219;
+                --green: #a6bf80;
+                --green-ink: #172011;
+                --forest: #9fd3ad;
+                --forest-ink: #142016;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+        }
+
+        main {
+            width: min(1040px, calc(100% - 32px));
+            min-height: 100vh;
+            margin: 0 auto;
+            display: grid;
+            align-content: center;
+            gap: 32px;
+            padding: 56px 0;
+        }
+
+        header {
+            max-width: 720px;
+        }
+
+        h1 {
+            margin: 0 0 16px;
+            font-size: clamp(2.6rem, 8vw, 5.4rem);
+            line-height: 0.98;
+            letter-spacing: 0;
+        }
+
+        p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.6;
+            font-size: 1.08rem;
+        }
+
+        .choices {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .choice {
+            min-height: 360px;
+            display: grid;
+            align-content: end;
+            gap: 18px;
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--panel);
+            color: var(--ink);
+            text-decoration: none;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .choice::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            opacity: 0.14;
+            background: var(--choice-image) center / cover no-repeat;
+        }
+
+        .choice > * {
+            position: relative;
+        }
+
+        .choice h2 {
+            margin: 0;
+            font-size: clamp(1.7rem, 4vw, 2.6rem);
+            line-height: 1;
+            letter-spacing: 0;
+        }
+
+        .choice p {
+            max-width: 24rem;
+        }
+
+        .button {
+            width: fit-content;
+            min-height: 52px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 18px;
+            border-radius: 8px;
+            color: var(--green-ink);
+            background: var(--green);
+            font-weight: 700;
+        }
+
+        .as-one .button {
+            color: var(--forest-ink);
+            background: var(--forest);
+        }
+
+        .beforecast {
+            --choice-image: url("img/general-forecast.png");
+        }
+
+        .as-one {
+            --choice-image: linear-gradient(135deg, #f2c879, #9fd3ad 52%, #6f8bbd);
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            padding-top: 22px;
+        }
+
+        footer a {
+            color: var(--forest);
+            font-weight: 700;
+        }
+
+        @media (max-width: 760px) {
+            main {
+                align-content: start;
+                padding-top: 64px;
+            }
+
+            .choices {
+                grid-template-columns: 1fr;
+            }
+
+            .choice {
+                min-height: 300px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Beforecast</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-                <li><a href="privacy-policy.html">Privacy Policy</a></li>
-            </ul>
-        </nav>
-    </header>
     <main>
-        <section>
-            <h2>Welcome to Beforecast</h2>
-            <p>Beforecast is your ultimate fishing weather app, designed to help anglers make informed decisions with real-time data. Get accurate weather forecasts, wind direction, air pressure, and moon phases for your current location or any specified location. The app uses your device's location locally to fetch data from Apple's WeatherKit API, ensuring your location stays private and never leaves your device.</p>
-            <h3>Screenshots</h3>
-            <div class="screenshots">
-                <img src="img/moon-phase.png" alt="Beforecast Moon Phase screen showing the current waning crescent phase and moon calendar for May 2025">
-                <img src="img/wind.png" alt="Beforecast Wind screen displaying wind direction, speed (10.6 mph), and gust (23.5 mph) for London">
-                <img src="img/air-pressure.png" alt="Beforecast Air Pressure screen showing current pressure (1,017 mbar) and forecast for London">
-                <img src="img/general-forecast.png" alt="Beforecast General Forecast screen with hourly and daily weather forecasts for London">
-            </div>
+        <header>
+            <h1>Simon Whitehouse Apps</h1>
+            <p>A small home for independent apps, useful tools, and the occasional idea that became real enough to need a button.</p>
+        </header>
+
+        <section class="choices" aria-label="Apps">
+            <a class="choice beforecast" href="beforecast.html">
+                <h2>Beforecast</h2>
+                <p>Fishing weather, wind, air pressure, and moon phases for planning better trips.</p>
+                <span class="button">Open Beforecast</span>
+            </a>
+
+            <a class="choice as-one" href="as-one-tomorrow.html">
+                <h2>As One Tomorrow</h2>
+                <p>One shared daily challenge for everyone. No streak pressure, no proof, no noise.</p>
+                <span class="button">Open As One Tomorrow</span>
+            </a>
         </section>
+
+        <footer>
+            <p>Looking for the As One Tomorrow privacy policy? <a href="as-one-tomorrow-privacy.html">Read it here</a>.</p>
+        </footer>
     </main>
-    <footer>
-        <p>© 2025 Beforecast. All rights reserved.</p>
-    </footer>
 </body>
 </html>

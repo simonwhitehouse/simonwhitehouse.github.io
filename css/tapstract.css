@@ -1,0 +1,16 @@
+.tap-showcase{background:#101814;color:#fff;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:10px;padding:clamp(22px,4vw,44px)}
+.tap-showcase strong{font-size:clamp(1.65rem,4vw,3.3rem);line-height:.95;letter-spacing:-.065em}
+.tap-showcase strong span{color:#8de7bd}
+.tap-showcase img{width:min(100%,175px);height:auto;justify-self:center;border-radius:24%;transform:rotate(8deg);box-shadow:10px 15px 38px #0008}
+.tap-hero{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,6vw,78px);align-items:center;padding:clamp(28px,6vw,70px) 0}
+.tap-hero h1{font-size:clamp(3.45rem,8vw,7.1rem);line-height:.91;letter-spacing:-.07em;font-weight:760;margin-bottom:22px;overflow-wrap:anywhere}
+.tap-hero .lead{margin:0;max-width:33rem}
+.tap-eyebrow{color:#315940;margin-bottom:16px}
+.tap-hero .status{background:#d7f4e2;color:#17402e}
+.tap-hero .actions a{font-weight:600;text-underline-offset:5px}
+.tap-art{margin:0;overflow:hidden;border-radius:var(--radius);background:#101814}
+.tap-art img{width:100%;height:auto}
+.tap-how{scroll-margin-top:24px;padding-top:23px}
+.tap-how>h2{font-size:clamp(2rem,5vw,3.35rem);letter-spacing:-.05em;line-height:1.08;margin:0 0 27px}
+.tap-how .features h3{font-size:1.25rem;letter-spacing:-.02em;margin:10px 0}
+@media(max-width:680px){.tap-hero{grid-template-columns:1fr}.tap-hero h1{font-size:clamp(3.45rem,13.6vw,5.1rem)}.tap-showcase strong{font-size:clamp(1.85rem,7vw,3rem)}}
